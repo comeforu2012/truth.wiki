@@ -2,7 +2,7 @@
 
 ### 公告：
 * 新软测试，Chrome+Lantern（蓝灯）组合。下载地址：https://github.com/comeforu2012/truth/wiki/Chrome-Lantern%EF%BC%88%E8%93%9D%E7%81%AF%EF%BC%89
-* 最近本软件依赖的谷歌ip在中国大陆已经被封的越来越少，使用体验有所下降。为了保证能够继续翻墙，请朋友们多预备几款翻墙软件，这里推荐几款：
+* 其它翻墙方式推荐：
  * 自由门：https://git.io/fgp
  * 无界：https://git.io/HNvvvQ
  * 以上两款软件直接运行即可自动打开系统默认浏览器翻墙。
