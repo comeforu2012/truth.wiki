@@ -14,3 +14,6 @@
 #### 文件校验信息：
 * 文件名：ChromeZX_v2015.12.21.7z
 * SHA1：8B5800E91297BE545D98654016D375ACF785F2A8
+
+#### 问题帮助：
+* 替换自己的appid的方法：https://github.com/comeforu2012/truth/blob/master/ChromeZX%E6%9B%BF%E6%8D%A2%E8%87%AA%E5%B7%B1%E7%9A%84appid%E7%9A%84%E6%96%B9%E6%B3%95.md
