@@ -1,5 +1,6 @@
 ### 说明：
 * 这是一种非常简单的翻墙方法。
+* 2015年12月25日测试发现此方法几乎不能用了，用24日修改DNS的方法也很难打开网页。不能用的朋友请改用[ChromeZX](https://github.com/comeforu2012/truth/wiki/ChromeZX)或[Chrome Lantern（蓝灯）](https://github.com/comeforu2012/truth/wiki/Chrome-Lantern%EF%BC%88%E8%93%9D%E7%81%AF%EF%BC%89)。
 * 2015年12月24日修改了服务器地址为域名形式，如果依然打不开，请修改系统DNS。目前测试可以准确解析的DNS有：
  * OpenDNS（国外）：208.67.222.222，208.67.220.220
  * 阿里DNS（国内）：223.5.5.5，223.6.6.6
