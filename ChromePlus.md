@@ -1,6 +1,6 @@
 #翻墙软件Chrome+发布页 ![](https://oq1gjg.bl3301.livefilestore.com/y2mlLXDCNxE4Puvrh_LvWZjKjFJWNvFh1qLCNBpKa_ykS9zlKUsqg2lImG3Tje3vbcsJt9TWo3BLvQP5Bs8xM_hLPpT3mvfZEcjo6e4sfZqSoM7F4Tr2GuZ2rOGGGzLdFgc/chrome48.ico?psid=1)
 
-# 祝朋友们新年快乐！Happy New Year!
+# [祝朋友们新年快乐！Happy New Year!](https://github.com/comeforu2012/truth/wiki/ChromePlus)
 * 新品测试：**ChromeZX**，下载地址：https://github.com/comeforu2012/truth/wiki/ChromeZX
 * 新软测试，Chrome+Lantern（蓝灯）组合。下载地址：https://github.com/comeforu2012/truth/wiki/Chrome-Lantern%EF%BC%88%E8%93%9D%E7%81%AF%EF%BC%89
 * 其它翻墙方式推荐：
