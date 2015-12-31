@@ -1,4 +1,4 @@
-##[# 祝朋友们新年快乐！Happy New Year!](https://github.com/comeforu2012/truth/wiki)
+##[ 祝朋友们新年快乐！Happy New Year!](https://github.com/comeforu2012/truth/wiki)
 ###点右边Pages下面的列表就可以查看各个项目→
 * [Android](https://github.com/comeforu2012/truth/wiki/Android)（几款安卓系统使用的翻墙软件）
 * [ChromePlus](https://github.com/comeforu2012/truth/wiki/ChromePlus)（谷歌Chrome+GoAgent翻墙组合）
