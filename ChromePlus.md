@@ -1,6 +1,6 @@
 #翻墙软件Chrome+发布页 ![](https://oq1gjg.bl3301.livefilestore.com/y2mlLXDCNxE4Puvrh_LvWZjKjFJWNvFh1qLCNBpKa_ykS9zlKUsqg2lImG3Tje3vbcsJt9TWo3BLvQP5Bs8xM_hLPpT3mvfZEcjo6e4sfZqSoM7F4Tr2GuZ2rOGGGzLdFgc/chrome48.ico?psid=1)
 
-### 公告：
+# 祝朋友们新年快乐！Happy New Year!
 * 新品测试：**ChromeZX**，下载地址：https://github.com/comeforu2012/truth/wiki/ChromeZX
 * 新软测试，Chrome+Lantern（蓝灯）组合。下载地址：https://github.com/comeforu2012/truth/wiki/Chrome-Lantern%EF%BC%88%E8%93%9D%E7%81%AF%EF%BC%89
 * 其它翻墙方式推荐：
@@ -14,20 +14,20 @@
 ***
 
 ####更新日志：
-* **2015年11月21日** 【完整版】更新ip。
+* **2016年1月1日** 【完整版】更新ip。
 * 【完整版】核心程序是Chrome36(含升级包)+GoAgent3.2.3（每天共享多G流量）
 * 请从下面的下载地址下载软件的压缩包，本软件不需要安装，下载后将压缩包解压出来，解压路径中最好不要包含中文，然后双击运行Chrome+.exe就可以同时启动代理软件和浏览器。（Win7系统需要右键点击Chrome+.exe，然后再点**“以管理员身份运行”**）
 
 #### 【完整版】下载地址：
-> * 百度盘j：http://pan.baidu.com/s/1eQ8sppS 提取密码：zx4n
+> * 百度盘j：http://pan.baidu.com/s/1sjW2gI5 提取密码：2dyu
 > * 百度盤n：
-> * 好盘：
-> * MEGA：https://mega.nz/#!IFJAQAYZ!ofS7i1tJJBAEmpTt-iJHbeyb36b_LYnVEnbHnr2-Duo
+> * 好盘：http://hf928.com/file/d6wfyr2/38bb57a4/
+> * MEGA：https://mega.nz/#!NcAnkD4B!ZXB01p_9jpWr98aIfjDB-uQ-gxZWIkp2-xsrt1Xxo-Y
 >   * 如何下载MEGA网盘文件，请**[点此](https://camo.githubusercontent.com/ae2b2eed84a93aa61d7adba2090332bd59b86452/68747470733a2f2f716e77626e712e626c333330312e6c69766566696c6573746f72652e636f6d2f79336d714d5953336f323447334a37614936316b544e323349566e54653578756e31357752306f6941496b7673633656483178723039486435335769446e4b6168316e7944547a3378555064395f716f4b4d6c6f73664e724d68306573794f76554342304246456644796c4a69766871794550354568754a613467745a4b3675613767364c366c307378656c4c46646a6473757333636942345962595a677a466a5050493734416f4d67485f38342f4d454741322e706e673f707369643d31)**查看。
-> * Dropbox：https://www.dropbox.com/s/2adnlllb9avcids/Chrome48_v2015.11.21.7z?dl=0
+> * Dropbox：https://www.dropbox.com/s/74mmq73a4x7d5e3/Chrome49_v2016.1.1.7z?dl=0
 > * 文件校验信息：
->  * 文件名：Chrome48_v2015.11.21.7z
->  * SHA1: 621179887A41C3DD810B420041C18A61339E1657
+>  * 文件名：Chrome49_v2016.1.1.7z
+>  * SHA1: 3C6478A14CAB982794337B22A3B94A73382F349E
 
 #### 【精简版】下载地址：
 > * 百度盘J：http://pan.baidu.com/s/1bn3BH0b 提取密码：dmyj
