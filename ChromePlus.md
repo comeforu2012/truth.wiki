@@ -19,7 +19,7 @@
 * 请从下面的下载地址下载软件的压缩包，本软件不需要安装，下载后将压缩包解压出来，解压路径中最好不要包含中文，然后双击运行Chrome+.exe就可以同时启动代理软件和浏览器。（Win7系统需要右键点击Chrome+.exe，然后再点**“以管理员身份运行”**）
 
 #### 【完整版】下载地址：
-> * 百度盘j：http://pan.baidu.com/s/1sjW2gI5 提取密码：2dyu
+> * 百度盘k：http://pan.baidu.com/s/1pKyX4wj 提取密码：2mbf
 > * 百度盤n：
 > * 好盘：http://hf928.com/file/d6wfyr2/38bb57a4/
 > * MEGA：https://mega.nz/#!NcAnkD4B!ZXB01p_9jpWr98aIfjDB-uQ-gxZWIkp2-xsrt1Xxo-Y
