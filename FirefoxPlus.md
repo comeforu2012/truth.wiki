@@ -1,6 +1,5 @@
 ## FirefoxPlus，一键翻墙。
 
-# 祝朋友们新年快乐！Happy New Year!
 * **新软测试，**Firefox+Lantern（蓝灯）组合。下载地址：https://github.com/comeforu2012/truth/wiki/Firefox-Lantern
 * 请及时更新flash插件，用于火狐的最新版flash插件官网下载地址：
  * http://fpdownload.macromedia.com/pub/flashplayer/latest/help/install_flash_player.exe
