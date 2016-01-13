@@ -1,8 +1,11 @@
-##[ 祝朋友们新年快乐！Happy New Year!](https://github.com/comeforu2012/truth/wiki)
 ###点右边Pages下面的列表就可以查看各个项目→
 * [Android](https://github.com/comeforu2012/truth/wiki/Android)（几款安卓系统使用的翻墙软件）
+* [Chrome Lantern（蓝灯）](https://github.com/comeforu2012/truth/wiki/Chrome-Lantern%EF%BC%88%E8%93%9D%E7%81%AF%EF%BC%89)（谷歌Chrome+Lantern翻墙组合）
+* [ChromePac](https://github.com/comeforu2012/truth/wiki/ChromePac)（极简单的http代理）
 * [ChromePlus](https://github.com/comeforu2012/truth/wiki/ChromePlus)（谷歌Chrome+GoAgent翻墙组合）
+* [ChromeZX](https://github.com/comeforu2012/truth/wiki/ChromeZX)（Chrome+XX-Net翻墙）
 * [FirefoxPlus](https://github.com/comeforu2012/truth/wiki/FirefoxPlus)（火狐Firefox+GoAgent翻墙组合）
+* [Firefox Lantern](https://github.com/comeforu2012/truth/wiki/Firefox-Lantern)（火狐Firefox+Lantern翻墙组合）
 * [iPhone](https://github.com/comeforu2012/truth/wiki/iPhone)（苹果iPhone、ios翻墙方法）
 * [MacOS](https://github.com/comeforu2012/truth/wiki/MacOS)（苹果Mac系统翻墙方法）
 * [YouTube视频下载](https://github.com/comeforu2012/truth/wiki/YouTube%E8%A7%86%E9%A2%91%E4%B8%8B%E8%BD%BD)（下载YouTube视频的方法）
