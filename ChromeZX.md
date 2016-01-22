@@ -1,5 +1,5 @@
 ## 公告：
-* 2016年1月22日 由于技术上的原因，问题无法解决，项目暂停。
+* 2016年1月22日 由于技术上的原因，问题无法解决，ChromeZX项目暂停。请改用[ChromePlus](https://github.com/comeforu2012/truth/wiki/ChromePlus)。
 
 ***
 
