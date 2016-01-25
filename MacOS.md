@@ -13,8 +13,9 @@
 ***
 
 
-### Mac系统使用GoAgent翻墙方法（已失效）
+### Mac系统使用GoAgent翻墙方法
 https://github.com/comeforu2012/GoAgentForMacOS/wiki
+* （2016年1月25日更新）此方法也适用于Linux系统。
 
 ***
 
